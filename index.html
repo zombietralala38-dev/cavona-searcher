@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cavona Searcher - Educational & Research Resources</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="logo">Cavona Searcher</h1>
+            <p class="tagline">Find trusted educational resources, news, and research papers</p>
+        </header>
+
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Search resources, topics, news..." 
+                    autocomplete="off"
+                >
+                <button id="searchBtn">Search</button>
+            </div>
+        </div>
+
+        <!-- Filter & View Controls -->
+        <div class="controls">
+            <div class="filter-group">
+                <label for="categoryFilter">Category:</label>
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="educational">Educational Resources</option>
+                    <option value="news">News Sources</option>
+                    <option value="research">Research & Academic</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="safetyFilter">Safety:</label>
+                <select id="safetyFilter">
+                    <option value="all">All Results</option>
+                    <option value="verified">✓ Verified Only</option>
+                    <option value="caution">⚠ Show Caution Items</option>
+                </select>
+            </div>
+
+            <div class="view-group">
+                <button id="shortViewBtn" class="view-btn active">Short View</button>
+                <button id="extendedViewBtn" class="view-btn">Extended View</button>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div class="results-container">
+            <div id="resultsInfo" class="results-info"></div>
+            <div id="resultsList" class="results-list"></div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Cavona Searcher • For School Projects & Research • Safety First</p>
+        </footer>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/filter.js"></script>
+    <script src="js/display.js"></script>
+</body>
+</html>
